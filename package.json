@@ -1,0 +1,8 @@
+{
+  "name": "com.orion.locomotion",
+  "version": "1.0.0",
+  "displayName": "Orion Locomotion",
+  "description": "Custom VR-style locomotion (thrusters + climbing) ported for Unity.",
+  "unity": "2021.3",
+  "author": { "name": "polardev-ui" }
+}
